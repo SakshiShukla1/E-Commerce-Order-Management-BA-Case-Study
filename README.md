@@ -85,7 +85,7 @@ The proposed future-state process aims to reduce manual intervention, improve in
 
 ## Project Files
 
-- 'Business-Requirements-Document.docx'
+- `Business-Requirements-Document.docx`
 - `Requirements-Traceability-Matrix.xlsx`
 - `Process-Gap-Analysis.xlsx`
 - `Test-Cases-and-UAT.xlsx`
